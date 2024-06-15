@@ -1,0 +1,134 @@
+.pc-only {
+    display: none !important;
+    @include md {
+        display: block !important;
+    }
+}
+.sp-only {
+    display: block !important;
+    @include md {
+        display: none !important;
+    }
+}
+.sm-sp-only {
+    display: block !important;
+    @include sm {
+        display: none !important;
+    }
+    &-inline {
+        display: inline !important;
+        @include sm {
+            display: none !important;
+        }
+    }
+}
+* {
+    font-family: $font-family-Yu-gosic;
+	font-size: 16px;
+    line-height: 1;
+}
+body {
+    //SP humb
+    &.is-open {
+        height: 100%;
+        overflow: hidden;
+    }
+}
+.inner {
+	margin:0 auto;
+	width: 100%;
+	max-width: $inner-width;
+    padding: 0 20px;
+    @include sm {
+        padding: 0 30px;
+    }
+    @include md {
+        padding: 0 40px;
+    }
+}
+a {
+	transition: 0.3s;
+	text-decoration: none;
+}
+.center {
+	text-align: center;
+}
+ul,li {
+    list-style: none;
+	padding: 0;
+}
+//
+.flex {
+    display: flex;
+    &.pc-flex {
+        @include umd {
+            display: block;
+        }
+    }
+    &.umd-column {
+        @include umd {
+            flex-direction: column;
+        }
+    }
+    &.uxl-column {
+        flex-direction: column;
+        @include xl {
+            flex-direction: row;
+        }
+    }
+    &.umd-column-reverse {
+        flex-direction: column-reverse;
+        @include md {
+            flex-direction: row;
+        }
+    }
+    &.uxl-column-reverse {
+        flex-direction: column-reverse;
+        @include xl {
+            flex-direction: row;
+        }
+        }
+    &-row-reverse {
+        display: flex;
+        flex-direction: row-reverse;
+        &.umd-column {
+            @include umd {
+                flex-direction: column;
+            }
+        }
+        &.uxl-column {
+            flex-direction: column;
+            @include xl {
+                flex-direction: row-reverse;
+            }
+        }
+        &.umd-column-reverse {
+            flex-direction: column-reverse;
+            @include md {
+                flex-direction: row-reverse;
+            }
+        }
+        &.uxl-column-reverse {
+            flex-direction: column-reverse;
+            @include xl {
+                flex-direction: row-reverse;
+            }
+        }
+    }
+}
+//line-height余白削除用
+@mixin lineHeight($line-height) {
+    &::before,
+    &::after {
+        content: "";
+        display: block;
+        width: 0;
+        height: 0;
+    }
+    &::before {
+        margin-top: calc((1 - #{$line-height}) * 0.5em);//文字上の余白を消す
+    }
+    &::after {
+        margin-bottom: calc((1 - #{$line-height}) * 0.5em);//文字下の余白を消す
+    }
+}

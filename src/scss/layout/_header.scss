@@ -1,0 +1,184 @@
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    //
+    height: 60px;
+    @include xl {
+        height: 80px;
+    }
+    &-inner {
+        width: 100%;
+        max-width: 1290px;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        //
+        @include md {
+            //
+            padding: 0 15px;
+        }
+    }
+    .logo {
+        img {
+            width: 100%;
+            max-width: 110px;
+            @include md {
+                max-width: 130px;
+            }
+        }
+    }
+    .navbox {
+        display: none;
+        width: fit-content;
+        margin-left: 15px;
+        @include lg {
+            margin-left: 28px;
+            margin-right: 28px;
+            display: block;
+        }
+        .nav_list {
+            @include md {
+                display: flex;
+                justify-content: center;
+                gap: 28px;
+            }
+            &_item {
+                font-weight: bold;
+                word-break: keep-all;
+                a {
+                    color: #1B224C;
+                    &:hover,&:active {
+                        color: #1B224C;
+                    }
+                }
+            }
+        }
+    }
+    .navbtn {
+        cursor: pointer;
+        z-index: +5;
+        //
+        margin: 20px 0px 20px auto;
+        @include lg {
+            display: none;
+            margin: 20px 0px 20px 20px;
+        }
+        .humb {
+            background-color: #1B224C;
+            display: inline-block;
+            position: relative;
+            width: 35px;
+            height: 35px;
+            span {
+                content: "";
+                position: absolute;
+                display: inline-block;
+                background-color: #fff;
+                height: 2px;
+                width: 20px;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                transition: transform 0.3s;
+                &:nth-child(1){
+                    top: 25%;
+                }
+                &:nth-child(3){
+                    top: 75%;
+                }
+            }
+        }
+        &.is-open {
+            .humb {
+                span {
+                    width: 25px;
+                    &:nth-child(1){
+                        transform:translate(-50%,10px) rotate(135deg);
+                    }
+                    &:nth-child(2){
+                        opacity: 0;
+                    }
+                    &:nth-child(3){
+                        transform:translate(-50%,-8px) rotate(-135deg);
+                    }
+                }
+            }
+        }
+    }
+    .contactbox {
+        display: none;
+        @include sm {
+            display: flex;
+            align-items: center;
+            margin-left:auto;
+            margin-right: 0;
+        }
+        @include lg {
+            margin-left:auto;
+            margin-right: 0;
+        }
+        .btnbox {
+            margin-left: 23px;
+            display: flex;
+            gap: 10px;
+            @include md {
+                gap: 10px;
+            }
+            .btn{
+                display: block;
+                color: #fff;
+                border-radius: 5px;
+                height: 50px;
+                text-align: center;
+                font-size: 14px;
+                font-weight: bold;
+                word-break: keep-all;
+                //
+                width: 120px;
+                padding: 18px 10px;
+                @include md {
+                    width: 120px;
+                }
+                @include xl {
+                    width: 142px;
+                    padding: 18px 10px;
+                }
+                &.contact {
+                    background-color: #1B224C;
+                }
+                &.download {
+                    background-color: #F5A623;
+                }
+            }
+        }
+        p {
+            text-align: right;
+            font-size: 12px;
+            a {
+                word-break: keep-all;
+                font-size: 16px;
+                font-weight: bold;
+                color: #1B224C;
+            }
+        }
+    }
+    .humberger-menu {
+        display: none;
+        &.is-open {
+            display: block;
+        }
+        //
+        height: 100vh;
+        width: 100%;
+        position:fixed;
+        top: 0;
+        left: 0;
+        background-color: rgba($color: #fff, $alpha: 1.0);
+        z-index: +5;
+    }
+}

@@ -1,0 +1,93 @@
+.mv {
+    position: relative;
+    margin-top: 60px;
+    //
+    background-color: transparent;
+    background-image: url(../images/top/fv.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    min-height: 700px;
+    //
+    background-position: left 75% center;
+    @include xl {
+        background-position: center center;
+        max-height: 556px;
+        margin-top: 80px;
+    }
+
+    &-inner {
+        max-width: $inner-width;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        font-family: $font-family-Yu-gosic;
+        //
+        padding-top: 190px;
+        @include md {
+            padding-top: 120px;
+        }
+        h1 {
+            color: #fff;
+            font-family: $font-family-Yu-gosic;
+            font-weight: bold;
+            text-align: center;
+            //
+            font-size: 36px;
+            @include md {
+                font-size: 36px;
+            }
+            @include xl {
+                font-size: 48px;
+            }
+        }
+        .sub-title {
+            color: #fff;
+            text-align: center;
+            font-weight: 500;
+            font-family: $font-family-Yu-gosic;
+            line-height: 1.72;
+            @include lineHeight(1.72);
+            //
+            padding-top: 25px;
+            font-size: 18px;
+            @include xl {
+                padding-top: 25px;
+                font-size: 18px;
+            }
+        }
+        .mv-btn {
+            font-weight: bold;
+            font-family: $font-family-Yu-gosic;
+            color: #fff;
+            display: block;
+            border-radius: 31px;
+            background-color: #F5A623;
+            margin: 0 auto;
+            padding: 15px 10px 15px 10px;
+            text-align: center;
+            //
+            width: 200px;
+            height: 45px;
+            margin-top: 51px;
+            @include xl {
+                //
+                padding: 22px 10px 22px 10px;
+                width: 260px;
+                height: 60px;
+                margin-top: 51px;
+            }
+
+        }
+        .contact {
+            display: block;
+            color: #fff;
+            text-align: center;
+            text-decoration: underline;
+            font-family: $font-family-Yu-gosic;
+            font-weight: 500;
+            //
+            margin-top: 22px;
+        }
+    }
+}

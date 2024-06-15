@@ -1,0 +1,53 @@
+@mixin sm {
+    @media (min-width: 576px) { @content; }
+}
+@mixin md {
+    @media (min-width: 768px) { @content; }
+}
+@mixin umd {
+    @media (max-width: 767px) { @content; }
+}
+@mixin lg {
+    @media (min-width: 992px) { @content; }
+}
+@mixin llg {
+    @media (min-width: 1100px) { @content; }
+}
+@mixin xl {
+    @media (min-width: 1200px) { @content; }
+}
+@mixin xxl {
+    @media (min-width: 1400px) { @content; }
+}
+// Typography
+$font-size-base: 0.9rem;
+$line-height-base: 1.6;
+
+$font-family-Montser:'Montserrat', sans-serif;
+$font-family: 'Noto Sans JP', sans-serif;
+$font-family-Yu-gosic:"游ゴシック体", "Yu Gothic", YuGothic, sans-serif;
+
+
+//width
+$max-width: 1280px;
+$inner-width: 980px;
+
+//
+.mb0 {
+    margin-bottom: 0px;
+}
+.mb10 {
+    margin-bottom: 10px;
+}
+.mb20 {
+    margin-bottom: 20px;
+}
+.mb30 {
+    margin-bottom: 30px;
+}
+.mb40 {
+    margin-bottom: 40px;
+}
+.mb50 {
+    margin-bottom: 50px;
+}

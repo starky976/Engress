@@ -1,0 +1,67 @@
+$defaultFontSize : 16;
+$defaultFontSizeSP : 14;
+.cta {
+    height: 217px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(../../assets/images/top/price.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    gap: 24px;
+    padding: 20px;
+    &.download {
+        background-image: url(../../assets/images/top/download-cta.png);
+        height: 256px;
+    }
+    &-txt {
+        font-size: calc( ( 18 / $defaultFontSizeSP ) * 1rem);
+        @include md {
+            font-size: calc( ( 26 / $defaultFontSize ) * 1rem);
+        }
+        color: #fff;
+        &.download {
+            font-size: calc( ( 18 / $defaultFontSizeSP ) * 1rem);
+            @include md {
+                font-size: calc( ( 32 / $defaultFontSize ) * 1rem);
+            }
+        }
+    }
+    .link {
+        &-plan {
+            margin: 0 auto;
+            color: #fff;
+            background-color: transparent;
+            max-width: 200px;
+            width: 100%;
+            height: 50px;
+            border-radius: 25px;
+            border:  1px solid #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        &-download {
+            margin: 0 auto;
+            color: #fff;
+            background-color: transparent;
+            width: 100%;
+            height: 50px;
+            border-radius: 25px;
+            background-color: #f5a623;
+            border:1px solid #f5a623;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 280px;
+            @include sm {
+            }
+        }
+        &-white {
+            color: #fff;
+            text-decoration: underline;
+        }
+    }
+}
